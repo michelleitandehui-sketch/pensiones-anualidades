@@ -1,0 +1,8 @@
+afiliado_id,nombre_completo,fecha_nacimiento,fecha_ingreso,salario_mensual,saldo_fondo,estado
+1,Elena Patricia Gómez Ruiz,1961-03-15,1995-01-01,28000.0,1850000.0,JUBILADO
+2,Miguel Ángel Torres León,1956-07-20,1990-06-01,35000.0,2400000.0,JUBILADO
+3,Rosa María Delgado Cruz,1963-11-10,2000-02-01,22000.0,1200000.0,JUBILADO
+4,José Luis Herrera Ortiz,1959-02-28,1992-04-01,30000.0,1600000.0,JUBILADO
+5,Ana Sofía Castillo Vega,1960-09-05,2005-08-01,18000.0,950000.0,JUBILADO
+6,Carlos Daniel Fuentes Mora,1958-12-12,1998-10-01,26000.0,1450000.0,JUBILADO
+7,Laura Isabel Sánchez Prado,1975-06-18,2010-03-01,24000.0,420000.0,ACTIVO

@@ -1,0 +1,4 @@
+plan_id,nombre_plan,edad_jubilacion,tasa_aportacion,tipo_renta,tasa_interes
+1,PLAN_BASICO_65,65,0.08,VITALICIA,0.04
+2,PLAN_INTERMEDIO_60,60,0.1,TEMPORAL_20,0.04
+3,PLAN_PREMIUM_65,65,0.12,VITALICIA,0.04
